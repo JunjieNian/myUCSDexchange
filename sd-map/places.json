@@ -171,7 +171,8 @@
       "id": "balboa-park", "name": "Balboa Park", "group": "公园与活动",
       "photos": [
         {"src": "photos/BalboaPark1.jpg"},
-        {"src": "photos/BalboaPark2.jpg"}
+        {"src": "photos/BalboaPark2.jpg"},
+        {"src": "photos/BalboaPark3.jpg", "alt": "December Nights 活动中，灯光投影照亮圣迭戈美术馆的外墙"}
       ],
       "coordinates": [32.73122, -117.14686],
       "description": "欧洲古典式建筑、植物园和大喷泉都在这里，挺适合拍照。沿 El Prado 可以走过好几座博物馆，圣诞节前还有活动。",
